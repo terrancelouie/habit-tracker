@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=ShopGui
+comment1.params=
+comment1.target=void\ makeShop()
+comment2.params=e
+comment2.target=void\ actionPerformed(java.awt.event.ActionEvent)
+comment3.params=
+comment3.target=void\ makeAddWindow()
+comment4.params=e
+comment4.target=void\ actionPerformed(java.awt.event.ActionEvent)
+comment5.params=e
+comment5.target=void\ actionPerformed(java.awt.event.ActionEvent)
+comment6.params=e
+comment6.target=void\ actionPerformed(java.awt.event.ActionEvent)
+comment7.params=panel
+comment7.target=void\ createShopGui(javax.swing.JPanel)
+numComments=8

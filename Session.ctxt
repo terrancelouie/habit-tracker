@@ -1,0 +1,17 @@
+#BlueJ class context
+comment0.target=Session
+comment1.params=name\ description\ date\ length
+comment1.target=Session(java.lang.String,\ java.lang.String,\ java.util.Date,\ int)
+comment2.params=
+comment2.target=java.lang.String\ getName()
+comment3.params=
+comment3.target=java.lang.String\ getDescription()
+comment4.params=
+comment4.target=java.util.Date\ getDate()
+comment5.params=n
+comment5.target=void\ setName(java.lang.String)
+comment6.params=d
+comment6.target=void\ setDescription(java.lang.String)
+comment7.params=d
+comment7.target=void\ setDate(java.util.Date)
+numComments=8
